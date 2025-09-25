@@ -1,0 +1,20 @@
+[project]
+name = "simple-chat"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp[cli]>=1.6.0",
+    "fastmcp>=0.0.8",
+    "uvicorn>=0.34.0",
+    "googlesearch-python>=1.3.0",
+    "ddgs>=9.6.0",
+    "markdownify>=1.2.0",
+    "tenacity>=8.5.0",
+    "bs4>=0.0.2",
+    "aiohttp>=3.11.16",
+]
+
+[dependency-groups]
+dev = []

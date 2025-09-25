@@ -1,0 +1,5 @@
+.venv
+.chainlit
+.env
+.files
+__pycache__/
