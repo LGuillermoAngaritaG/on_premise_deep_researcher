@@ -205,3 +205,8 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Deep Researcher keeps everything in one file
+*.db
+*.db-wal
+*.db-shm
